@@ -1,9 +1,12 @@
 Welcome to the VR_Multiplayer wiki!
 
-Setup Multiplayer
 1.Open the VR template.
+> asdasd
+> asdasd
+
 2.Check openxr plugin: 
-2.1.Go to toolbar that on the top of your unity editor, 
+
+>2.1.Go to toolbar that on the top of your unity editor, 
 
 Picture 1.1 toolbar
 2.2.select Window, select package manager, select Packages: as Packages: Unity Registry 
