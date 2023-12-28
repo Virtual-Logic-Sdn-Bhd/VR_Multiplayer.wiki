@@ -8,6 +8,7 @@
 *** Thanks again! Now go create something AMAZING! :D
 -->
 
+![favicon](https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/e140f089-9472-4515-bf47-bc3058796a60)
 
 
 <!-- PROJECT SHIELDS -->
