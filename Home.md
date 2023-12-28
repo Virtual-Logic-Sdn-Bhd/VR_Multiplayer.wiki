@@ -8,7 +8,7 @@
 *** Thanks again! Now go create something AMAZING! :D
 -->
 
-![favicon](https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/e140f089-9472-4515-bf47-bc3058796a60)
+
 
 
 <!-- PROJECT SHIELDS -->
@@ -32,9 +32,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/383c64aa-fadc-4597-ae0f-8a9c5551f0e5">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
-
-
+    <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/2ec21ef40e79cdaba6e8ee05e9c2bd5abacf5b12/assets/favicon.JPEG" alt="Logo" width="16" height="16">
   </a>
 
 <h3 align="center">project_title</h3>
