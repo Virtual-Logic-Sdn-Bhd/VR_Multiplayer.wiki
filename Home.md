@@ -114,7 +114,8 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
    1. First nested list item
    1. First nested list item
 
-#<font size="1">asdasd</font>
+<font size="1">asdasd</font>
+<font size="2"> asdasd </font>
     
 1. Check openxr plugin: 
    1. Go to toolbar that on the top of your unity editor, 
