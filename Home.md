@@ -30,9 +30,9 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/github_username/repo_name">
+  <a href="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/383c64aa-fadc-4597-ae0f-8a9c5551f0e5">
     <img src="images/logo.png" alt="Logo" width="80" height="80">
-![favicon](https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/383c64aa-fadc-4597-ae0f-8a9c5551f0e5)
+
 
   </a>
 
