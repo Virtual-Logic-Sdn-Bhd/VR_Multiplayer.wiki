@@ -112,6 +112,8 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 1. Open the VR template
 2. Check openxr plugin
+   2.1 Go to toolbar that on the top of your unity editor, 
+
 
 
 ### Prerequisites
