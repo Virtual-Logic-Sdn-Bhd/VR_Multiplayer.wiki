@@ -113,6 +113,9 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Open the VR template.
    1. First nested list item
    1. First nested list item
+
+#<font size="1">asdasd</font>
+    
 1. Check openxr plugin: 
    1. Go to toolbar that on the top of your unity editor, 
    1. select Window, select package manager, select Packages: as Packages: Unity Registry 
