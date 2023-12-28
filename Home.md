@@ -35,7 +35,7 @@
     <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/2ec21ef40e79cdaba6e8ee05e9c2bd5abacf5b12/assets/favicon.JPEG" alt="Logo" width="16" height="16">
   </a>
 
-<h3 align="center">project_title</h3>
+<h3 align="center">VR Multiplayer</h3>
 
   <p align="center">
     project_description
