@@ -117,12 +117,26 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Here is the steps to updates manifest file, if it is greater than 1.9.1 please move to step X (link).
 1. Close the project and go back to unity hub, right click this project or left click that 3 dots icon.
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
+1. Select Show in Explorer
+1. Enter your project -> Packages -> open manifest
+1. ctrl + f to open search bar and type openxr
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
+1. Change this from “1.8.2” to “1.9.1”
+1. Remember to save the file
+1. Reopen the file, the unity should show it is downloading packages.
+1. Use same method to check openxr version
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
+1. Set up Photon:
+1. Create your own photon account, log in.
+1. Download sdk, (this part can be skipped, since the project already have the sdk)
+1. Go to the photon website and select SDKs at the top right side.
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
+1. Select the product as fusion
+1. Select the Engine | Framework | platform as unity
+1. Click this button and click GET FUSION SDK button
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
 
 
-
-
-
-assets/ToolBar.png
 
 ### Prerequisites
 
