@@ -134,10 +134,18 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Select the product as fusion
 1. Select the Engine | Framework | platform as unity
 1. Click this button and click GET FUSION SDK button
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
-
-
-
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+1. This project is built with fusion1,  so select switch to Fusion 1
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+1. Download it from the link, the sdk should started with 1.x.x instead of 2.x.x
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+1. Go back to toolbar -> import package -> import custom package -> select the sdk 
+1. Create Photon game Id 
+1. Tool bar -> fusion -> fusion setup -> fusion setup -> open the photon Dashboard.
+1. Click create a new app
+1. Select photon sdk as fusion, and select sdk version as fusion 1 and fill in other details
+1. Copy paste the code into the Fusion App id and press enter
+1. Set up hall (a place let user enter code to enter specific lobby )
 ### Prerequisites
 
 This is an example of how to list things you need to use the software and how to install them.
