@@ -107,23 +107,15 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 
 
-<!-- GETTING STARTED -->
-## Getting Started
-
 1. Open the VR template.
-   1. First nested list item
-   1. First nested list item
-
-<font size="1">asdasd</font>
-<font size="2"> asdasd </font>
-
 1. Check openxr plugin: 
-   1. Go to the toolbar that's on the top of your Unity editor.
-   1. <a href="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/383c64aa-fadc-4597-ae0f-8a9c5551f0e5">
-      <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/2ec21ef40e79cdaba6e8ee05e9c2bd5abacf5b12/assets/favicon.JPEG" alt="Logo" width="16" height="16">
-     </a>
-   1. Select Window, select Package Manager, select Packages: as Packages: Unity Registry 
-
+1. Go to the toolbar that's on the top of your Unity editor.
+   1. <img src=assets/ToolBar.png alt="Logo" width="16" height="16">
+     
+1. Continue the list:
+      1. Select **Window**.
+      1. Select **Package Manager**.
+      1. Select **Packages: Unity Registry**.
 
 
 
