@@ -175,7 +175,6 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Back to the NonNativeKeyboard > keyboard_Background > search, disable background and inputField(TMP), and also disable the search’s image components and Axis Slider components
 1. The keyboard should looks like
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
-### Prerequisites
 1. Back to the inputfield of the ui, add ShowKeyBoard script to it.
 1. Run the game to test the keyboard is working or not
 1. How to Make a VR Keyboard in Unity - Poke and Ray Interaction (youtube.com) can follow this video to improve the keyboard.
@@ -187,10 +186,32 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Before setup the rest of works, lets give a brief how the logic works in this electric plug
 1. Explanation : The logic will run on the hand, when the hand touches the switch, it will change switch1 or switch2 variable to true or false to indicate the switch is turning on or off. Before changing the variable, the user will request a permission (stateAuthority) of the object, to let the server give the player the power to
 modify it. If they did not request stateAuthority, the switch will only be changed locally which other players cannot spot the changing. The color of the switch will be changed according to the variable which green = true while red = false. If one of the switches is off, then the player is allowed to grab the plug. Once the player puts the plug into the socket, it should display a red cube above on the extension. If both of the switches are turned on, when the player touches the plug, the player can see a yellow cube on its hand to represent the shock effect. (This effect only works on the first player that enter the lobby, while other player cannot see it on their hand, have not solved yet)
+1. Open XR Origin > Camera Offset > Left Controller, add the PlugLogic script and Network Object component to it.
+1. Drag and drop the Visual that under the shockEffect from the same hand
+1. Drag and drop the switch1 (Environment setup > Plug Rig > switch1 ) and switch2 ( Environment setup > Plug Rig > connector strip1 > switch2 ) to switch1 Color and Switch 2 Color.
+1. Drag and drop the connector strip 1(Environment Setup > Plug Rig > connector strip 1) to the socket interactor.
+1. Drag and drop the plugCollider (Environment Setup > Cable1 > plug > plug Collider)to the Plug Collider
+1. Drag and drop the plug (Environment Setup > Cable1 > plug )to the Plug
+1. Refer this picture setup plug Logic (this is the Plug Logic of Left Hand)
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+1. After everything is correct except another hand, let's copy the Plug Logic components by right clicking it and selecting copy components and paste it into another hand
+1. Remember to change the Visual of Plug Logic from another hand.
+1. Remember to add the network object to the hand
+1. Also attach plug logic from another hand by click the target button at the right side and select plug logic from another hand.
+1. Let's test it.
 
-### Installation
-1. Drag the environment setup and place it on the floor while under the big red cube, feels free to adjust the
-cube as long as it is above the environment setup.
+1. Test the result with 1 pc with a standalone vr headset (recommended) or 1 pc.
+1. 1 pc and standalone vr headset (oculus)
+1. Let's build a apk file first,
+1. Before building the project, make sure the XR Simulator is off for both scenes, this gameObject will conflict with the VR headset user.
+1. Edit > project settings > XR Plug-in Management > OpenXr
+1. Remember to add oculus controller, and also the project is android not pc
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+1. Enable the Meta Quest Support in All features, also click its settings and make sure Force Remove Internet Permission is off
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+1. File > build settings and make sure the MainMenu and TestGame scene is in correct number and being enable, and platform is Android with these settings
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+1. Click build to build the project
 
 1. Get a free API Key at [https://example.com](https://example.com)
 2. Clone the repo
