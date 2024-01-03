@@ -267,12 +267,16 @@ with photon without building a whole socket script for photon fusion. Network va
 Ver1: (it can't synchronize the switch1, switch2 variable between local both hand)
 Solution: have to separate the code, only 1 script that stores and updates the
 switch. And it should be put at an empty object. Each
-1.3.4 Improvement & bug
+
+Improvement & bug
 1. No hand animation: The example does not use the hand animation code that is
 provided from the photon. Basically change animation according to the hand
-command. 2. Socket Visual problem: At the end of the mission, the plug is being put at the
+command. 
+2. Socket Visual problem: At the end of the mission, the plug is being put at the
 socket, its rotation is not the same as the attached gameobject, instead it remains
-its 0,0,0 rotation. 3. Socket Visual problem: the plug sometimes looks vibrating at its start socket. 4. PlugLogic: the code contains trigger detection and update switch variable and
+its 0,0,0 rotation. 
+3. Socket Visual problem: the plug sometimes looks vibrating at its start socket. 
+4. PlugLogic: the code contains trigger detection and update switch variable and
 make the plug grabbable after condition is met , the trigger detection should have
 separate script with the switch variable and plug grabbable.
 5. The socket system is not fully completed yet, it is functionable to grab an object
