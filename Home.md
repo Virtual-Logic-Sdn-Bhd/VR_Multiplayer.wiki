@@ -102,9 +102,9 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. # **Open the VR template.**
 1. # **Check openxr plugin:** 
 1. Go to the toolbar that's on the top of your Unity editor.
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" alt="ToolBar" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" alt="ToolBar" width="70%">
 1. Select Window, select package manager, select Packages: as Packages: Unity Registry.
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
+   1. <img src= "https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/PackageManager.png" alt="PackageManager" width="50%"> 
 1. *Note if openXR plugin version is not greater than 1.9.1, please update it by changing its manifest file.
 1. Here is the steps to updates manifest file, if it is greater than 1.9.1 please move to step X (link).
 1. Close the project and go back to unity hub, right click this project or left click that 3 dots icon.
