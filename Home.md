@@ -150,7 +150,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Create join button for the user to enter the lobby, right click panel, select ui -> button- textmesh pro
 1. Select the text inside the button object and change its text to “join the room”, also adjust the size of the button like width:80 , height:20 and font size like 7.
 1. Let's make them functionable. Create an empty object called manager, and add Connection Manager and Network Manager code to it. Drag the input field to the connection manager. Search RunnerPrefab from the project search bar. Drag the RunnerPrefab into the Runner Prefab.
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/RunnerPrefab.png" alt="RunnerPrefab.png" width="100%">
 
 1. Explanation: the connection manager will pass the text to the network manager, Network manager will based on the code and search the room, if the room does exist, then the player will join the room, if the room does not exist, then the lobby will be created. Before joining the room,the game will create the network runner and then the player will load the scene locally, once the scene is ready, then join the game based on the setting.
 
