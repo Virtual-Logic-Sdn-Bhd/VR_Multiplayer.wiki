@@ -126,11 +126,11 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Select the product as fusion
 1. Select the Engine | Framework | platform as unity
 1. Click this button and click GET FUSION SDK button
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" alt="ToolBar" width="100%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. This project is built with fusion1,  so select switch to Fusion 1
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Download it from the link, the sdk should started with 1.x.x instead of 2.x.x
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Go back to toolbar -> import package -> import custom package -> select the sdk 
 1. Create Photon game Id 
 1. Tool bar -> fusion -> fusion setup -> fusion setup -> open the photon Dashboard.
@@ -140,7 +140,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. # Set up hall (a place let user enter code to enter specific lobby)
 1. Steps up UI
 1. Open the prototype scene, create UI by right click hierarchy select XR -> UI Canvas and scale it to 0.01
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Right click Canvas and select ui -> panel
 1. Right click Canvas and select ui -> inputField(TMP)
 1. Select inputField(TMP), type room name into the Text, example: 123. Thus, when another player also types 123 on this input field. After they click, join the room. They will join into the same lobby
@@ -148,7 +148,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Create join button for the user to enter the lobby, right click panel, select ui -> button- textmesh pro
 1. Select the text inside the button object and change its text to “join the room”, also adjust the size of the button like width:80 , height:20 and font size like 7.
 1. Let's make them functionable. Create an empty object called manager, and add Connection Manager and Network Manager code to it. Drag the input field to the connection manager. Search RunnerPrefab from the project search bar. Drag the RunnerPrefab into the Runner Prefab.
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 
 1. Explanation: the connection manager will pass the text to the network manager, Network manager will based on the code and search the room, if the room does exist, then the player will join the room, if the room does not exist, then the lobby will be created. Before joining the room,the game will create the network runner and then the player will load the scene locally, once the scene is ready, then join the game based on the setting.
 
@@ -156,17 +156,17 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 1. So a basic hall prototype is complete, lets user vr or XR Device simulator to test it.
 1. Click file -> build settings, check the scene number. Current scene should be 0 and the next scene that will be loaded after player click the button is 1. (can refer back to the network manager codes)
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Play the game and test, *When tested with a VR headset please inactive the XR Device Simulator.
 
 1. Let's add a virtual keyboard for the user
 1. Search NonNativeKeyboard from the project files, put it into the scene and make it close to the panel.
 1. Deactivate the close on Inactivity from the Non Native Keyboard components from Non Native Keyboard object
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Remove graphic Raycaster from NonNativeKeyboard and replace it with Tracked device Graphic Raycaster
 1. Back to the NonNativeKeyboard > keyboard_Background > search, disable background and inputField(TMP), and also disable the search’s image components and Axis Slider components
 1. The keyboard should looks like
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Back to the inputfield of the ui, add ShowKeyBoard script to it.
 1. Run the game to test the keyboard is working or not
 1. How to Make a VR Keyboard in Unity - Poke and Ray Interaction (youtube.com) can follow this video to improve the keyboard.
@@ -174,7 +174,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Now we have to set up a basic electric plug in this scene.
 1. Drag the environment setup and place it on the floor while under the big red cube, feels free to adjust the cube as long as it is above the environment setup.
 1. Click the socket (Environment setup > Socket1 > handDetectionArea > socket), Drag n drop the Cube(1) (Objective > Cube1) to the Hover Entered and event sets to GameObject.SetActive
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Before setup the rest of works, lets give a brief how the logic works in this electric plug
 1. Explanation : The logic will run on the hand, when the hand touches the switch, it will change switch1 or switch2 variable to true or false to indicate the switch is turning on or off. Before changing the variable, the user will request a permission (stateAuthority) of the object, to let the server give the player the power to
 modify it. If they did not request stateAuthority, the switch will only be changed locally which other players cannot spot the changing. The color of the switch will be changed according to the variable which green = true while red = false. If one of the switches is off, then the player is allowed to grab the plug. Once the player puts the plug into the socket, it should display a red cube above on the extension. If both of the switches are turned on, when the player touches the plug, the player can see a yellow cube on its hand to represent the shock effect. (This effect only works on the first player that enter the lobby, while other player cannot see it on their hand, have not solved yet)
@@ -185,7 +185,7 @@ modify it. If they did not request stateAuthority, the switch will only be chang
 1. Drag and drop the plugCollider (Environment Setup > Cable1 > plug > plug Collider)to the Plug Collider
 1. Drag and drop the plug (Environment Setup > Cable1 > plug )to the Plug
 1. Refer this picture setup plug Logic (this is the Plug Logic of Left Hand)
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. After everything is correct except another hand, let's copy the Plug Logic components by right clicking it and selecting copy components and paste it into another hand
 1. Remember to change the Visual of Plug Logic from another hand.
 1. Remember to add the network object to the hand
@@ -198,11 +198,11 @@ modify it. If they did not request stateAuthority, the switch will only be chang
 1. Before building the project, make sure the XR Simulator is off for both scenes, this gameObject will conflict with the VR headset user.
 1. Edit > project settings > XR Plug-in Management > OpenXr
 1. Remember to add oculus controller, and also the project is android not pc
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Enable the Meta Quest Support in All features, also click its settings and make sure Force Remove Internet Permission is off
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. File > build settings and make sure the MainMenu and TestGame scene is in correct number and being enable, and platform is Android with these settings
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
 1. Test
 1. Use SideQuest to load the project to your headset
 1. Run the project on oculus quest 2, and use another headset to connect to the pc and run it.
