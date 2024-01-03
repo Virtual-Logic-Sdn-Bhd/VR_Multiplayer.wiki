@@ -1,7 +1,7 @@
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a name="readme-top"></a>
 <!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
+*** Thanks for checking out the Bes<img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">t-README-Template. If you have a suggestion
 *** that would make this better, please fork the repo and create a pull request
 *** or simply open an issue with the tag "enhancement".
 *** Don't forget to give the project a star!
@@ -126,11 +126,11 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Select the product as fusion
 1. Select the Engine | Framework | platform as unity
 1. Click this button and click GET FUSION SDK button
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="Fusion.png" width="100%">
 1. This project is built with fusion1,  so select switch to Fusion 1
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion1.png" alt="Fusion1.png" width="100%">
 1. Download it from the link, the sdk should started with 1.x.x instead of 2.x.x
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/FusionSDK.png" alt="FusionSDK.png" width="100%">
 1. Go back to toolbar -> import package -> import custom package -> select the sdk 
 1. Create Photon game Id 
 1. Tool bar -> fusion -> fusion setup -> fusion setup -> open the photon Dashboard.
