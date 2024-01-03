@@ -118,7 +118,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Reopen the file, the unity should show it is downloading packages.
 1. Use same method to check openxr version
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/OpenXRVersion.png" alt="OpenXRVersion" width="100%"> 
-1. # **Set up Photon:**
+1. # Set up Photon:
 1. Create your own photon account, log in.
 1. Download sdk, (this part can be skipped, since the project already have the sdk)
 1. Go to the photon website and select SDKs at the top right side.
@@ -140,10 +140,12 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. # Set up hall (a place let user enter code to enter specific lobby)
 1. Steps up UI
 1. Open the prototype scene, create UI by right click hierarchy select XR -> UI Canvas and scale it to 0.01
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion.png" alt="ToolBar" width="100%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/UICanva.png" alt="UICanva.png" width="100%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/scaleDown.png" alt="scaleDown.png" width="100%">
 1. Right click Canvas and select ui -> panel
 1. Right click Canvas and select ui -> inputField(TMP)
 1. Select inputField(TMP), type room name into the Text, example: 123. Thus, when another player also types 123 on this input field. After they click, join the room. They will join into the same lobby
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/textMeshPro.png" alt="textMeshPro.png" width="100%">
 1. Can modify the width and height of the input field, select the text object by list down inputField(TMP), list down text area, select Text to adjust its font size. 
 1. Create join button for the user to enter the lobby, right click panel, select ui -> button- textmesh pro
 1. Select the text inside the button object and change its text to “join the room”, also adjust the size of the button like width:80 , height:20 and font size like 7.
