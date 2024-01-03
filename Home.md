@@ -211,8 +211,15 @@ modify it. If they did not request stateAuthority, the switch will only be chang
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
 1. File > build settings and make sure the MainMenu and TestGame scene is in correct number and being enable, and platform is Android with these settings
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
-1. Click build to build the project
-
+1. Test
+1. Use SideQuest to load the project to your headset
+1. Run the project on oculus quest 2, and use another headset to connect to the pc and run it.
+1. Make sure both of them enter the same lobby id.
+1. After switching to the next scene, they should be able to see each other after hand models have been spawned.
+1. Test it with these test plan
+   1. 1)Yellow cube can u see it?
+   1. 2)Switch button will change color correctly from both side Color will update correctly after different hand touching example: left hand touch upper switch, right hand touch lower switch, they will update correctly, the
+switch1 and switch 2 variable should be synchronize from both hand.
 1. Get a free API Key at [https://example.com](https://example.com)
 2. Clone the repo
    ```sh
