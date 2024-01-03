@@ -217,9 +217,72 @@ modify it. If they did not request stateAuthority, the switch will only be chang
 1. Make sure both of them enter the same lobby id.
 1. After switching to the next scene, they should be able to see each other after hand models have been spawned.
 1. Test it with these test plan
-   1. 1)Yellow cube can u see it?
-   1. 2)Switch button will change color correctly from both side Color will update correctly after different hand touching example: left hand touch upper switch, right hand touch lower switch, they will update correctly, the
+   1. Yellow cube can u see it?
+   1. Switch button will change color correctly from both side Color will update correctly after different hand touching example: left hand touch upper switch, right hand touch lower switch, they will update correctly, the
 switch1 and switch 2 variable should be synchronize from both hand.
+   1. Plug grabbing also works correctly (only can be grab when one of the switch is
+off)
+   1. Both of the player can see Red box when plug is put into the socket.
+1. Extra(learn)
+1. Multiplayer (Basic)
+3 type of multiplayer mode in photon fusion
+Host-client mode, shared mode, dedicated server(server acts as a host)
+
+Pros & cons (what i experience)
+Host-client mode can deliver better physic interaction in vr, your hand can be
+block by table. Shared mode cannot achieve it but it is still able to let the user grab and detect
+triggers in vr. The object that is held by the player can do some collision with an
+object that is not grabbed by another player. How photon fusion shared mode works:
+Everyone is in single player mode at the start (can be skip), After that, when they join the rooms, the game will become multiplayer. The player only can affect the game object and the variable when they have the
+permission (stateAuthority <each network object has their own stateAuthority>),
+if they don’t have the stateAuthority of the game object, it will only work on local, the gameobject will not be affected and sync to other player’s game. Photons
+fusion only collects data from the player that has state authority and sends it to
+other players. We just has to add the function that prepare by photon
+<img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+
+This code will request itself stateAuthority and transfer to the player. This is a await function means it will request without blocking other code running, thus only the code below will have to wait for this code to get stateAuthority. The rest will just run without being block. In shared mode, everyone has their body’s state authority, but other script object will be own by the first entered user, unless Inside the example, This project is built by photon fusion 1 in shared mode. Inside shared mode there is 2 type of grabbing solution Local grab or network grab, Local grab: cannot prevent the player from grabbing the object by just unticking a grabbable object. Network grab: can prevent the player to grab the object by just untick the network grabbable object
+
+(11) How To Make a Multiplayer Game in VR? - Photon - YouTube
+Follow this video to create a simple VR multiplayer
+* create UI with xr -> ui
+* if want develop openXR multiplayer, u should not using oculus integration bla
+bla bla
+* standalone vr support can be solved by install latest openXR version which is
+1.9.1 and then untick the force remove internet permission setting. Save it and restart it and ensure it is untick. * A issue: the hand reset to default rotation, (solution create a parent, and set it to your interpolation target instead of visual hand) (this issue also can be solve and be simplifier by upgrading to fusion 2, but consider the experience i had with fusion 1, I suggest only upgrade to fusion 2 when u really need it.)
+
+If u face tons of error in unity that relates to photon and unity that listed on (0,0)
+● Dont put [Networked] on unity stuff, example: Render
+● [Networked] variables should only be variables
+● Inside the documentation, they encourage use networkbool instead of bool, haven't find out the reason yet
+
+Multiplayer plug
+High level concept of the plug:
+When switch 1 ( that one near the invisible wall ) is on while switch 2 (that one at the extensions ) is also on. Players cannot grab the plug, they only can grab the plug when either one of the switches is off. If the player wants to grab the plug, there should be some shock effect come out / ui warning to notify the player they cannot grab it now, it is dangerous. When they grab the plug and put it at the socket. There should be something to notify player they finish the mission (using red block in this example)
+
+
+XR Socket Multiplayer Toggler
+This script is written to build a bridge that connects between xr socket with
+photon fusion. The benefits of this script will be using the existing unity xr toolkit
+with photon without building a whole socket script for photon fusion. Network variable only synchronize between user, cannot synchronize between
+Ver1: (it can't synchronize the switch1, switch2 variable between local both hand)
+Solution: have to separate the code, only 1 script that stores and updates the
+switch. And it should be put at an empty object. Each
+1.3.4 Improvement & bug
+1. No hand animation: The example does not use the hand animation code that is
+provided from the photon. Basically change animation according to the hand
+command. 2. Socket Visual problem: At the end of the mission, the plug is being put at the
+socket, its rotation is not the same as the attached gameobject, instead it remains
+its 0,0,0 rotation. 3. Socket Visual problem: the plug sometimes looks vibrating at its start socket. 4. PlugLogic: the code contains trigger detection and update switch variable and
+make the plug grabbable after condition is met , the trigger detection should have
+separate script with the switch variable and plug grabbable.
+5. The socket system is not fully completed yet, it is functionable to grab an object
+that is not is not inside the socket and put it at a socket. If the object is inside the
+socket at the start, the developer will have to write code to disable the socket
+and activate the network hand collider grabbable the object. 6. VR too high
+7. Player wont disconnected
+8. Shockz effect is not displayed?
+
+
 1. Get a free API Key at [https://example.com](https://example.com)
 2. Clone the repo
    ```sh
