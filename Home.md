@@ -75,7 +75,7 @@
     <li><a href="#contributing">Contributing</a></li>
     <li><a href="#license">License</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
+    <li><a herb="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
 
@@ -94,14 +94,10 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 ### Built With
 
-* [![Next][Next.js]][Next-url]
-* [![React][React.js]][React-url]
-* [![Vue][Vue.js]][Vue-url]
-* [![Angular][Angular.io]][Angular-url]
-* [![Svelte][Svelte.dev]][Svelte-url]
-* [![Laravel][Laravel.com]][Laravel-url]
-* [![Bootstrap][Bootstrap.com]][Bootstrap-url]
-* [![JQuery][JQuery.com]][JQuery-url]
+<img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/a1f89d51-dd6b-4432-84db-e9983b1d9e63" width="20%">
+<img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/f82a7ea0-6609-4c17-a3c5-58423d4d210f" width="20%" >
+
+
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
