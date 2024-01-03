@@ -104,7 +104,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 
 1. Open the VR template.
-1. Check openxr plugin: 
+1. **Check openxr plugin:** 
 1. Go to the toolbar that's on the top of your Unity editor.
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" alt="ToolBar" width="676" height="80">
 1. Select Window, select package manager, select Packages: as Packages: Unity Registry.
