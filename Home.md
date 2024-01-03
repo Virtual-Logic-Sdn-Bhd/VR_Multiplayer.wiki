@@ -97,14 +97,10 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/a1f89d51-dd6b-4432-84db-e9983b1d9e63" width="20%">
 <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/f82a7ea0-6609-4c17-a3c5-58423d4d210f" width="20%" >
 
-
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-
-1. Open the VR template.
-1. **Check openxr plugin:** 
+1. # **Open the VR template.**
+1. # **Check openxr plugin:** 
 1. Go to the toolbar that's on the top of your Unity editor.
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" alt="ToolBar" width="676" height="80">
 1. Select Window, select package manager, select Packages: as Packages: Unity Registry.
@@ -122,7 +118,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Reopen the file, the unity should show it is downloading packages.
 1. Use same method to check openxr version
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80"> 
-1. Set up Photon:
+1. # **Set up Photon:**
 1. Create your own photon account, log in.
 1. Download sdk, (this part can be skipped, since the project already have the sdk)
 1. Go to the photon website and select SDKs at the top right side.
@@ -141,7 +137,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Click create a new app
 1. Select photon sdk as fusion, and select sdk version as fusion 1 and fill in other details
 1. Copy paste the code into the Fusion App id and press enter
-1. Steps below will teach u about how to set up hall (a place let user enter code to enter specific lobby )
+1. # Set up hall (a place let user enter code to enter specific lobby)
 1. Steps up UI
 1. Open the prototype scene, create UI by right click hierarchy select XR -> UI Canvas and scale it to 0.01
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
@@ -219,7 +215,7 @@ switch1 and switch 2 variable should be synchronize from both hand.
    1. Plug grabbing also works correctly (only can be grab when one of the switch is
 off)
    1. Both of the player can see Red box when plug is put into the socket.
-1. Extra(learn)
+1. # Extra(learn)
 1. Multiplayer (Basic)
 3 type of multiplayer mode in photon fusion
 Host-client mode, shared mode, dedicated server(server acts as a host)
@@ -284,18 +280,7 @@ and activate the network hand collider grabbable the object. 6. VR too high
 
 
 1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
-   ```sh
-   git clone https://github.com/github_username/repo_name.git
-   ```
-3. Install NPM packages
-   ```sh
-   npm install
-   ```
-4. Enter your API in `config.js`
-   ```js
-   const API_KEY = 'ENTER YOUR API';
-   ```
+
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
