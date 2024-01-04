@@ -94,7 +94,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. This project is built with fusion1,  so select switch to Fusion 1
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/Fusion1.png" alt="Fusion1.png" width="100%">
 1. Download it from the link, the sdk should started with 1.x.x instead of 2.x.x
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/FusionSDK.png" alt="FusionSDK.png" width="50%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/FusionSDK.png" alt="FusionSDK.png" width="70%">
 1. Go back to toolbar -> import package -> import custom package -> select the sdk 
 1. Create Photon game Id 
 1. Tool bar -> fusion -> fusion setup -> fusion setup -> open the photon Dashboard.
@@ -104,7 +104,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. # Set up hall (a place let user enter code to enter specific lobby)
 1. Steps up UI
 1. Open the prototype scene, create UI by right click hierarchy select XR -> UI Canvas and scale it to 0.01
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/UICanva.png" alt="UICanva.png" width="50%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/UICanva.png" alt="UICanva.png" width="60%">
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/scaleDown.png" alt="scaleDown.png" width="100%">
 1. Right click Canvas and select ui -> panel
 1. Right click Canvas and select ui -> inputField(TMP)
@@ -122,7 +122,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 1. So a basic hall prototype is complete, lets use vr or XR Device simulator to test it.
 1. Click file -> build settings, check the scene number. Current scene should be 0 and the next scene that will be loaded after player click the button is 1. (can refer back to the network manager codes)
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/BuildSettings.png" alt="BuildSettings.png" width="50%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/BuildSettings.png" alt="BuildSettings.png" width="70%">
 1. Play the game and test, *When tested with a VR headset please inactive the XR Device Simulator.
 
 1. Let's add a virtual keyboard for the user
@@ -140,7 +140,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Now we have to set up a basic electric plug in this scene.
 1. Drag the environment setup and place it on the floor while under the big red cube, feels free to adjust the cube as long as it is above the environment setup.
 1. Click the socket (Environment setup > Socket1 > handDetectionArea > socket), Drag n drop the Cube(1) (Objective > Cube1) to the Hover Entered and event sets to GameObject.SetActive
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/XRSocketInteractor.png" alt="XRSocketInteractor.png" width="30%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/XRSocketInteractor.png" alt="XRSocketInteractor.png" width="60%">
 1. Before setup the rest of works, lets give a brief how the logic works in this electric plug
 1. Explanation : The logic will run on the hand, when the hand touches the switch, it will change switch1 or switch2 variable to true or false to indicate the switch is turning on or off. Before changing the variable, the user will request a permission (stateAuthority) of the object, to let the server give the player the power to
 modify it. If they did not request stateAuthority, the switch will only be changed locally which other players cannot spot the changing. The color of the switch will be changed according to the variable which green = true while red = false. If one of the switches is off, then the player is allowed to grab the plug. Once the player puts the plug into the socket, it should display a red cube above on the extension. If both of the switches are turned on, when the player touches the plug, the player can see a yellow cube on its hand to represent the shock effect. (This effect only works on the first player that enter the lobby, while other player cannot see it on their hand, have not solved yet)
