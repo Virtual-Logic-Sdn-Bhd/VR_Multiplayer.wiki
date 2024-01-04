@@ -135,7 +135,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/VirtualKeyboard.png" alt="VirtualKeyboard.png" width="100%">
 1. Back to the inputfield of the ui, add ShowKeyBoard script to it.
 1. Run the game to test the keyboard is working or not
-1. How to Make a VR Keyboard in Unity - Poke and Ray Interaction (youtube.com) can follow this video to improve the keyboard.
+1. [How To Make a VR Keyboard in Unity](https://www.youtube.com/watch?v=irJm8LkkDGw&t=927s)_
 1. Set up lobby
 1. Now we have to set up a basic electric plug in this scene.
 1. Drag the environment setup and place it on the floor while under the big red cube, feels free to adjust the cube as long as it is above the environment setup.
@@ -200,7 +200,7 @@ other players. We just has to add the function that prepare by photon
 
 This code will request itself stateAuthority and transfer to the player. This is a await function means it will request without blocking other code running, thus only the code below will have to wait for this code to get stateAuthority. The rest will just run without being block. In shared mode, everyone has their body’s state authority, but other script object will be own by the first entered user, unless Inside the example, This project is built by photon fusion 1 in shared mode. Inside shared mode there is 2 type of grabbing solution Local grab or network grab, Local grab: cannot prevent the player from grabbing the object by just unticking a grabbable object. Network grab: can prevent the player to grab the object by just untick the network grabbable object
 
-(11) How To Make a Multiplayer Game in VR? - Photon - YouTube
+[How To Make a Multiplayer Game in VR? - Photon - YouTube](https://www.youtube.com/watch?v=0MOlnKF8umU)_
 Follow this video to create a simple VR multiplayer
 * create UI with xr -> ui
 * if want develop openXR multiplayer, u should not using oculus integration bla
