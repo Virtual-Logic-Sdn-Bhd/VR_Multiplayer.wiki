@@ -64,6 +64,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 # **Open the VR template.**
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 # **Check openxr plugin:** 
 1. Go to the toolbar that's on the top of your Unity editor.
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" alt="ToolBar" width="100%">
