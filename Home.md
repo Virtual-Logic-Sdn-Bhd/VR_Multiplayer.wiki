@@ -162,7 +162,7 @@ modify it. If they did not request stateAuthority, the switch will only be chang
 1. Drag and drop the plugCollider (Environment Setup > Cable1 > plug > plug Collider)to the Plug Collider
 1. Drag and drop the plug (Environment Setup > Cable1 > plug )to the Plug
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/PlugLogic.png" alt="PlugLogic.png" width="50%">
-1. After everything is correct except another hand, let's copy the Plug Logic components by right clicking it and selecting copy components and paste it into another hand
+1. After everything is same with the picture except another hand, let's copy the Plug Logic components by right clicking it and selecting copy components and paste it into another hand
 1. Remember to change the Visual of Plug Logic from another hand.
 1. Remember to add the network object to the hand
 1. Also attach plug logic from another hand by click the target button at the right side and select plug logic from another hand.
