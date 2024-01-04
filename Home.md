@@ -182,11 +182,11 @@ switch1 and switch 2 variable should be synchronize from both hand.
 off)
    1. Both of the player can see Red box when plug is put into the socket.
 1. # Extra(learn)
-1. Multiplayer (Basic)
+* Multiplayer (Basic)
 3 type of multiplayer mode in photon fusion
 Host-client mode, shared mode, dedicated server(server acts as a host)
 
-Pros & cons (what i experience)
+* Pros & cons (what i experience)
 Host-client mode can deliver better physic interaction in vr, your hand can be
 block by table. Shared mode cannot achieve it but it is still able to let the user grab and detect
 triggers in vr. The object that is held by the player can do some collision with an
@@ -196,7 +196,7 @@ permission (stateAuthority <each network object has their own stateAuthority>),
 if they don’t have the stateAuthority of the game object, it will only work on local, the gameobject will not be affected and sync to other player’s game. Photons
 fusion only collects data from the player that has state authority and sends it to
 other players. We just has to add the function that prepare by photon
-<img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
 
 This code will request itself stateAuthority and transfer to the player. This is a await function means it will request without blocking other code running, thus only the code below will have to wait for this code to get stateAuthority. The rest will just run without being block. In shared mode, everyone has their body’s state authority, but other script object will be own by the first entered user, unless Inside the example, This project is built by photon fusion 1 in shared mode. Inside shared mode there is 2 type of grabbing solution Local grab or network grab, Local grab: cannot prevent the player from grabbing the object by just unticking a grabbable object. Network grab: can prevent the player to grab the object by just untick the network grabbable object
 
@@ -209,16 +209,16 @@ bla bla
 1.9.1 and then untick the force remove internet permission setting. Save it and restart it and ensure it is untick. * A issue: the hand reset to default rotation, (solution create a parent, and set it to your interpolation target instead of visual hand) (this issue also can be solve and be simplifier by upgrading to fusion 2, but consider the experience i had with fusion 1, I suggest only upgrade to fusion 2 when u really need it.)
 
 If u face tons of error in unity that relates to photon and unity that listed on (0,0)
-● Dont put [Networked] on unity stuff, example: Render
-● [Networked] variables should only be variables
-● Inside the documentation, they encourage use networkbool instead of bool, haven't find out the reason yet
+* Dont put [Networked] on unity stuff, example: Render
+* [Networked] variables should only be variables
+* Inside the documentation, they encourage use networkbool instead of bool, haven't find out the reason yet
 
-Multiplayer plug
-High level concept of the plug:
+* Multiplayer plug
+* High level concept of the plug:
 When switch 1 ( that one near the invisible wall ) is on while switch 2 (that one at the extensions ) is also on. Players cannot grab the plug, they only can grab the plug when either one of the switches is off. If the player wants to grab the plug, there should be some shock effect come out / ui warning to notify the player they cannot grab it now, it is dangerous. When they grab the plug and put it at the socket. There should be something to notify player they finish the mission (using red block in this example)
 
 
-XR Socket Multiplayer Toggler
+* XR Socket Multiplayer Toggler
 This script is written to build a bridge that connects between xr socket with
 photon fusion. The benefits of this script will be using the existing unity xr toolkit
 with photon without building a whole socket script for photon fusion. Network variable only synchronize between user, cannot synchronize between
@@ -226,7 +226,7 @@ Ver1: (it can't synchronize the switch1, switch2 variable between local both han
 Solution: have to separate the code, only 1 script that stores and updates the
 switch. And it should be put at an empty object. Each
 
-Improvement & bug
+* Improvement & bug
 1. No hand animation: The example does not use the hand animation code that is
 provided from the photon. Basically change animation according to the hand
 command. 
