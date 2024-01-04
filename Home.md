@@ -63,8 +63,8 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-1. # **Open the VR template.**
-1. # **Check openxr plugin:** 
+# **Open the VR template.**
+# **Check openxr plugin:** 
 1. Go to the toolbar that's on the top of your Unity editor.
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" alt="ToolBar" width="100%">
 1. Select Window -> package manager, select Packages: as Packages: Unity Registry.
@@ -82,7 +82,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Reopen the file, the unity should show it is downloading packages.
 1. Use same method to check openxr version
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/OpenXRVersion.png" alt="OpenXRVersion" width="50%"> 
-1. # Set up Photon:
+# Set up Photon:
 1. Create your own photon account, log in.
 1. Download sdk, (this part can be skipped, since the project already have the sdk)
 1. Go to the photon website and select SDKs at the top right side.
@@ -101,7 +101,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Click create a new app
 1. Select photon sdk as fusion, and select sdk version as fusion 1 and fill in other details
 1. Copy paste the code into the Fusion App id and press enter
-1. # Set up hall (a place let user enter code to enter specific lobby)
+# Set up hall (a place let user enter code to enter specific lobby)
 1. Steps up UI
 1. Open the prototype scene, create UI by right click hierarchy select XR -> UI Canvas and scale it to 0.01
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/UICanva.png" alt="UICanva.png" width="60%">
@@ -136,7 +136,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Back to the inputfield of the ui, add ShowKeyBoard script to it.
 1. Run the game to test the keyboard is working or not
 1. [How To Make a VR Keyboard in Unity](https://www.youtube.com/watch?v=irJm8LkkDGw&t=927s) Follow this video to improve the virtual keyboard if u want
-1. # Set up lobby
+# Set up lobby
 1. Now we have to set up a basic electric plug in this scene.
 1. Drag the environment setup and place it on the floor while under the big red cube, feels free to adjust the cube as long as it is above the environment setup.
 1. Click the socket (Environment setup > Socket1 > handDetectionArea > socket), Drag n drop the Cube(1) (Objective > Cube1) to the Hover Entered and event sets to GameObject.SetActive
@@ -145,12 +145,12 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Explanation : The logic will run on the hand, when the hand touches the switch, it will change switch1 or switch2 variable to true or false to indicate the switch is turning on or off. Before changing the variable, the user will request a permission (stateAuthority) of the object, to let the server give the player the power to
 modify it. If they did not request stateAuthority, the switch will only be changed locally which other players cannot spot the changing. The color of the switch will be changed according to the variable which green = true while red = false. If one of the switches is off, then the player is allowed to grab the plug. Once the player puts the plug into the socket, it should display a red cube above on the extension. If both of the switches are turned on, when the player touches the plug, the player can see a yellow cube on its hand to represent the shock effect. (This effect only works on the first player that enter the lobby, while other player cannot see it on their hand, have not solved yet)
 1. Open XR Origin > Camera Offset > Left Controller, add the PlugLogic script and Network Object component to it.
+1. Refer this picture below to setup plug Logic (that is the Plug Logic of Left Hand)
 1. Drag and drop the Visual that under the shockEffect from the same hand
 1. Drag and drop the switch1 (Environment setup > Plug Rig > switch1 ) and switch2 ( Environment setup > Plug Rig > connector strip1 > switch2 ) to switch1 Color and Switch 2 Color.
 1. Drag and drop the connector strip 1(Environment Setup > Plug Rig > connector strip 1) to the socket interactor.
 1. Drag and drop the plugCollider (Environment Setup > Cable1 > plug > plug Collider)to the Plug Collider
 1. Drag and drop the plug (Environment Setup > Cable1 > plug )to the Plug
-1. Refer this picture setup plug Logic (this is the Plug Logic of Left Hand)
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/PlugLogic.png" alt="PlugLogic.png" width="50%">
 1. After everything is correct except another hand, let's copy the Plug Logic components by right clicking it and selecting copy components and paste it into another hand
 1. Remember to change the Visual of Plug Logic from another hand.
@@ -181,7 +181,7 @@ switch1 and switch 2 variable should be synchronize from both hand.
    1. Plug grabbing also works correctly (only can be grab when one of the switch is
 off)
    1. Both of the player can see Red box when plug is put into the socket.
-1. # Extra(learn)
+# Extra(learn)
 * Multiplayer (Basic)
 3 type of multiplayer mode in photon fusion
 Host-client mode, shared mode, dedicated server(server acts as a host)
