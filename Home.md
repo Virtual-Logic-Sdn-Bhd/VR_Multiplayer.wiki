@@ -198,15 +198,15 @@ off)
 3 type of multiplayer mode in photon fusion
 Host-client mode, shared mode, dedicated server(server acts as a host)
 
-* Pros & cons (what i experience)
+* Pros & cons (what I have experienced)
 Host-client mode can deliver better physic interaction in vr, your hand can be
 block by table. Shared mode cannot achieve it but it is still able to let the user grab and detect
 triggers in vr. The object that is held by the player can do some collision with an
 object that is not grabbed by another player. How photon fusion shared mode works:
-Everyone is in single player mode at the start (can be skip), After that, when they join the rooms, the game will become multiplayer. The player only can affect the game object and the variable when they have the
+Everyone is in single player mode at the start (not compulsory), After that, when they join the rooms, the game will become multiplayer. The player only can affect the game object and the variable when they have the
 permission (stateAuthority <each network object has their own stateAuthority>),
 if they don’t have the stateAuthority of the game object, it will only work on local, the gameobject will not be affected and sync to other player’s game. Photons
-fusion only collects data from the player that has state authority and sends it to
+fusion only collects data from the player that has that object's state authority and sends it to
 other players. We just has to add the function that prepare by photon
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
 
