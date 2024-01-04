@@ -244,10 +244,6 @@ and activate the network hand collider grabbable the object. 6. VR too high
 7. Player wont disconnected
 8. Shockz effect is not displayed?
 
-
-1. Get a free API Key at [https://example.com](https://example.com)
-
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
