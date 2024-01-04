@@ -208,7 +208,7 @@ permission (stateAuthority <each network object has their own stateAuthority>),
 if they don’t have the stateAuthority of the game object, it will only work on local, the gameobject will not be affected and sync to other player’s game. Photons
 fusion only collects data from the player that has that object's state authority and sends it to
 other players. We just has to add the function that prepare by photon
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/ToolBar.png" width="676" height="80">
+   ![image](https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/assets/100255271/9827b7e9-ce10-4e24-a225-22ed678b9e5b)
 
 This code will request itself stateAuthority and transfer to the player. This is a await function means it will request without blocking other code running, thus only the code below will have to wait for this code to get stateAuthority. The rest will just run without being block. In shared mode, everyone has their body’s state authority, but other script object will be own by the first entered user, unless Inside the example, This project is built by photon fusion 1 in shared mode. Inside shared mode there is 2 type of grabbing solution Local grab or network grab, Local grab: cannot prevent the player from grabbing the object by just unticking a grabbable object. Network grab: can prevent the player to grab the object by just untick the network grabbable object
 
