@@ -83,7 +83,8 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Reopen the file, the unity should show it is downloading packages.
 1. Use same method to check openxr version
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/OpenXRVersion.png" alt="OpenXRVersion" width="50%"> 
-# Set up Photon:
+# Set up Photon: 
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 1. Create your own photon account, log in.
 1. Download sdk, (this part can be skipped, since the project already have the sdk)
 1. Go to the photon website and select SDKs at the top right side.
@@ -102,7 +103,8 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Click create a new app
 1. Select photon sdk as fusion, and select sdk version as fusion 1 and fill in other details
 1. Copy paste the code into the Fusion App id and press enter
-# Set up hall (a place let user enter code to enter specific lobby)
+# Set up hall (a place let user enter code to enter specific lobby) 
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 1. Steps up UI
 1. Open the prototype scene, create UI by right click hierarchy select XR -> UI Canvas and scale it to 0.01
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/UICanva.png" alt="UICanva.png" width="60%">
@@ -138,6 +140,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Run the game to test the keyboard is working or not
 1. [How To Make a VR Keyboard in Unity](https://www.youtube.com/watch?v=irJm8LkkDGw&t=927s) Follow this video to improve the virtual keyboard if u want
 # Set up lobby
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 1. Now we have to set up a basic electric plug in this scene.
 1. Drag the environment setup and place it on the floor while under the big red cube, feels free to adjust the cube as long as it is above the environment setup.
 1. Click the socket (Environment setup > Socket1 > handDetectionArea > socket), Drag n drop the Cube(1) (Objective > Cube1) to the Hover Entered and event sets to GameObject.SetActive
@@ -182,7 +185,8 @@ switch1 and switch 2 variable should be synchronize from both hand.
    1. Plug grabbing also works correctly (only can be grab when one of the switch is
 off)
    1. Both of the player can see Red box when plug is put into the socket.
-# Extra(learn)
+# Extra(learn) 
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 * Multiplayer (Basic)
 3 type of multiplayer mode in photon fusion
 Host-client mode, shared mode, dedicated server(server acts as a host)
