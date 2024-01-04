@@ -136,7 +136,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Back to the inputfield of the ui, add ShowKeyBoard script to it.
 1. Run the game to test the keyboard is working or not
 1. [How To Make a VR Keyboard in Unity](https://www.youtube.com/watch?v=irJm8LkkDGw&t=927s) Follow this video to improve the virtual keyboard if u want
-1. Set up lobby
+1. # Set up lobby
 1. Now we have to set up a basic electric plug in this scene.
 1. Drag the environment setup and place it on the floor while under the big red cube, feels free to adjust the cube as long as it is above the environment setup.
 1. Click the socket (Environment setup > Socket1 > handDetectionArea > socket), Drag n drop the Cube(1) (Objective > Cube1) to the Hover Entered and event sets to GameObject.SetActive
