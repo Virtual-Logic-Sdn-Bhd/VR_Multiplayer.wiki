@@ -168,7 +168,7 @@ modify it. If they did not request stateAuthority, the switch will only be chang
 1. Enable the Meta Quest Support in All features, also click its settings and make sure Force Remove Internet Permission is off
    1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/MetaQuestSupport.png" alt="MetaQuestSupport.png" width="30%">
 1. File > build settings and make sure the MainMenu and TestGame scene is in correct number and being enable, and platform is Android with these settings
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/BuildSettings.png" alt="BuildSettings.png" width="50%">
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/BuildSettings.png" alt="BuildSettings.png" width="70%">
 1. Test
 1. Use SideQuest to load the project to your headset
 1. Run the project on oculus quest 2, and use another headset to connect to the pc and run it.
