@@ -81,7 +81,7 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 1. Remember to save the file
 1. Reopen the file, the unity should show it is downloading packages.
 1. Use same method to check openxr version
-   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/OpenXRVersion.png" alt="OpenXRVersion" width="100%"> 
+   1. <img src="https://github.com/Virtual-Logic-Sdn-Bhd/VR_Multiplayer/blob/0d50011527f14113f73d7ed1e348db7487ad0e89/assets/OpenXRVersion.png" alt="OpenXRVersion" width="50%"> 
 1. # Set up Photon:
 1. Create your own photon account, log in.
 1. Download sdk, (this part can be skipped, since the project already have the sdk)
